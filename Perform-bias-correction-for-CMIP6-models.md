@@ -16,4 +16,4 @@
 |EC-Earth3-Veg| |
 |INM-CM5-0||  tmax- tmin -pr|
 |MPI-ESM1-2-HR|| tmax- tmin -pr|
-|MRI-ESM2-0| tmax- tmin -pr | | |  tmax- tmin -pr|
+|MRI-ESM2-0| | tmax- tmin -pr | |  tmax- tmin -pr|
