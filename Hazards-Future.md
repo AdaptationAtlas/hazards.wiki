@@ -8,7 +8,7 @@
 |Heat Stress Livestock| Ready |Ready |Ready |Ready |Ready |Ready |
 |Heat Stress generic crop|Ready  | Ready |Ready |Ready |Ready |Ready |
 |Heat Stress maize|Ready  |Ready |Ready |Ready |Ready |Ready |
-|Aridity Index|Ready  |Ready |Ready |Ready ||
+|Aridity Index|Ready  |Ready |Ready |||
 |Dry Days|Ready |Ready |Ready |Ready |Ready |Ready |
 |Soil water stress|Ready |Ready |Ready |Ready |Ready |Ready |
 |Waterlogging|Ready |Ready |Ready |Ready |Ready |Ready |
@@ -22,7 +22,7 @@
 |Heat Stress Livestock| Ready |Ready |Ready |Ready |Ready |Ready |
 |Heat Stress generic crop|Ready  | Ready |Ready |Ready |Ready |Ready |
 |Heat Stress maize|Ready  |Ready |Ready |Ready |Ready |Ready |
-|Aridity Index|Ready  |Ready ||||
+|Aridity Index||Ready ||||
 |Dry Days|Ready |Ready |Ready |Ready |Ready |Ready |
 |Soil water stress|Ready |Ready |Ready |Ready |Ready |Ready |
 |Waterlogging|Ready |Ready |Ready |Ready |Ready |Ready |
